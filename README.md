@@ -1,6 +1,6 @@
 # Prime number checker
 
-A small C++ program that reads a whole number and says whether it is prime. I wrote it in September 2023 as a first-year programming exercise.
+A small C++ program that reads a whole number and says whether it is prime. I wrote it in September 2023 as a programming exercise.
 
 It uses trial division up to the square root of the number, so the check takes O(√n) steps.
 
